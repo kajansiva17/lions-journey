@@ -1,0 +1,1 @@
+export function LoadingScreen() { return <div className="loading-screen" role="status" aria-live="polite"><div className="loading-emblem">♌</div><strong>Lion's Journey</strong><span>Preparing the village…</span><i/></div> }

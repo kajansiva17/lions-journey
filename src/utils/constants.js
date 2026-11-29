@@ -1,0 +1,9 @@
+export const WORLD_RADIUS = 47
+export const LION_RADIUS = 0.85
+export const WALK_SPEED = 5.2
+export const RUN_SPEED = 9
+export const TURN_SPEED = 2.25
+export const JUMP_SPEED = 8.4
+export const GRAVITY = 22
+export const SAVE_KEY = 'lions-journey-save-v1'
+export const SPAWN = [0, 0, 38]

@@ -1,0 +1,2 @@
+import { Component } from 'react'
+export class ErrorBoundary extends Component{state={error:null};static getDerivedStateFromError(error){return{error}}render(){return this.state.error?<main className="error-screen"><section className="panel"><h1>The trail went quiet</h1><p>The 3D world could not start. Reload the page or try a browser with WebGL enabled.</p><button className="primary" onClick={()=>location.reload()}>Reload Game</button></section></main>:this.props.children}}

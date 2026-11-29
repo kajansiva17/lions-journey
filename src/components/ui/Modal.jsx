@@ -1,0 +1,1 @@
+export function Modal({ title, children, onClose, wide=false }) { return <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label={title}><section className={`panel modal ${wide?'wide':''}`}><div className="modal-head"><h2>{title}</h2>{onClose&&<button className="icon-btn" onClick={onClose} aria-label="Close">×</button>}</div>{children}</section></div> }
